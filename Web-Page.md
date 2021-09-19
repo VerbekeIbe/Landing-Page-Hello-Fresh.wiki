@@ -1,8 +1,10 @@
-As mentioned before we got a template at hand. So the only thing I had to do was fill in the content and redo the colors.
+As mentioned before we got a template at hand. So the only thing we (the students) had to do was fill in the content and redo the colors to fit our brand of choice
 
 ## Colors
 
 I mainly used shades of green throughout the website as this fitted the known Hello Fresh style well. In addition I used white & grays for some contrast and as an alternative button-color.
+
+![Website Screenshot](https://github.com/VerbekeIbe/Landing-Page-Hello-Fresh/blob/main/documentation/Hello%20Fresh%20Site%20Screenshot.png).
 
 ## Content
 
