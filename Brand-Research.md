@@ -29,4 +29,4 @@ In addition, Hello Fresh uses pure white and a couple shades of gray.
 
 **Animation**
 
-As mentioned before, the Hello Fresh target audience is not necessarily the most tech-minded. Therefore animation should be applied subtly and with a clear purpose and sense of taste. I also believe looping animations would be less confusing and/or distracting to the costumer if done well.
+As mentioned before, the Hello Fresh target audience is not necessarily the most tech-minded. Therefore animation should be applied subtly and with a clear purpose and sense of taste. I also came to the conclusion looping animations would be less confusing and/or distracting to the costumer if done well.
