@@ -9,3 +9,19 @@ I deliberately chose a brand that was not particulary tech-related as I wanted t
 I started my research by downloading the Hello Fresh app and taking a look at their website. I also found [this website](https://design.studio/work/hellofresh) about the branding and design of Hello Fresh by the people who actually made it. I took a lot of pointers from DesignStudio and created a document where I could keep track of my research. I mainly looked into typography, color usage and overall corporate identity through animation and positioning.
 
 ## Results
+
+**Typography**
+
+Hello Fresh mainly uses a single font family (Source Sans Pro), which is a free Google font. They mainly use the regular, bold and semi-bold variants on their website.
+
+**Colors**
+
+The Hello Fresh color scheme is based around 5 main colors, the iconic green being the most important one. The other colors are used more subtly and revolve around different actions in the kitchen.
+
+![Hello Fresh Color Scheme](https://github.com/VerbekeIbe/Landing-Page-Hello-Fresh/blob/main/documentation/Branding%20Colors.png)
+
+In addition, Hello Fresh uses pure white and a couple shades of gray.
+
+![Neutral Colors Hello Fresh](https://github.com/VerbekeIbe/Landing-Page-Hello-Fresh/blob/main/documentation/Hello%20Fresh%20Neutral%20Colors.png)
+
+**Animation**
